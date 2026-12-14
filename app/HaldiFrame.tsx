@@ -1,0 +1,170 @@
+
+import { motion, Variants } from "motion/react";
+import Image from "next/image";
+
+const cardVariants : Variants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.7,
+    ease: "easeOut",
+      staggerChildren: 0.12,
+      delayChildren: 0.15,
+    },
+  },
+};
+
+const itemVariants : Variants = {
+  hidden: { opacity: 0, y: 10 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.5,
+      ease: "easeOut",
+    },
+  },
+};
+
+const HaldiFrame = () => {
+  const mapUrl =
+    "https://maps.app.goo.gl/hXqk6ke49o8VKzEF9";
+
+  return (
+    <motion.section
+      id="haldi"
+      variants={cardVariants}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+      className="relative mx-auto mb-12 flex h-fit w-full max-w-sm flex-col items-center gap-4 rounded-xl  p-5  shadow-sm"
+    >
+        <div className="absolute inset-0 -z-10 h-140">
+                <Image
+                  src="/Images/HaldiBg.png"
+                  fill
+                  alt="Frame"
+                  loading="eager"
+                  className="object-cover p-4 object-top
+                  mask-[radial-gradient(ellipse_90%_90%_at_50%_50%,black_40%,transparent_60%)]
+                  
+                  "
+                />
+              </div>
+      {/* Header */}
+      <motion.span
+        variants={itemVariants}
+        className="mt-44 text-xs font-semibold tracking-[0.3em] text-primary/60"
+      >
+        शुभ मंगलम
+      </motion.span>
+
+      <motion.span
+        variants={itemVariants}
+        className="text-xl font-semibold text-primary"
+      >
+        🌼 हळद समारंभ 🌼
+      </motion.span>
+
+      {/* Decorative divider */}
+      <motion.div
+        variants={itemVariants}
+        className="flex w-1/2 items-center gap-3"
+      >
+        <div className="h-px flex-1 bg-primary/30" />
+        <span className="text-xs text-primary">✦</span>
+        <div className="h-px flex-1 bg-primary/30" />
+      </motion.div>
+
+      {/* Date and time */}
+      <motion.span
+        variants={itemVariants}
+        className="mt-2 text-3xl text-center font-semibold text-primary"
+      >
+        २७ डिसेंबर २०२६
+      </motion.span>
+
+      <motion.span
+        variants={itemVariants}
+        className="text-lg font-medium text-primary/80"
+      >
+        सायंकाळी ४:०० (रविवार)
+      </motion.span>
+
+      {/* Venue */}
+      <motion.div
+        variants={itemVariants}
+        className="mt-32 flex flex-col items-center gap-2"
+      >
+        <span className="text-lg font-semibold text-primary">
+          स्थळ
+        </span>
+
+        <span className="text-base font-sans font-semibold text-primary">
+  {" "}
+  रीजन्सी प्लाझा{" "}
+</span>{" "}
+<span className="font-sans text-center text-sm leading-6 text-primary/80">
+  {" "}
+  रूम क्र. ००४, पहिला मजला, ए विंग, <br />
+  कर्जत–मुरबाड रोड, कर्जत, <br />
+  रायगड जिल्हा, नेरळ, <br />
+  महाराष्ट्र – ४१०१०१{" "}
+</span>
+      </motion.div>
+
+      {/* Google Maps button */}
+      <motion.a
+        variants={itemVariants}
+        href={mapUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        whileHover={{ y: -2, scale: 1.02 }}
+        whileTap={{ scale: 0.97 }}
+        className="font-sans mt-2 inline-flex items-center justify-center gap-2 rounded-full border border-primary bg-primary px-6 py-2.5 text-sm font-semibold text-white shadow-md"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.5" />
+        </svg>
+        View on Google Maps
+      </motion.a>
+
+      <motion.div
+        variants={itemVariants}
+        className="mt-2 h-px w-full bg-primary/30"
+      />
+
+      {/* Footer */}
+      <motion.span
+        variants={itemVariants}
+        className="text-center text-sm font-medium leading-6 text-primary"
+      >
+        आपल्या उपस्थितीने सोहळ्याची
+        <br />
+        शोभा वाढवावी!
+      </motion.span>
+
+      <motion.span
+        variants={itemVariants}
+        className="text-lg text-primary/60"
+      >
+        ✦ ❀ ✦
+      </motion.span>
+    </motion.section>
+  );
+};
+
+export default HaldiFrame;

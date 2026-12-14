@@ -19,7 +19,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${imperialScript.variable}  h-full antialiased`}
     >
-      <body className="h-full w-full flex flex-col flex-1 bg-background text-primary font-imperial overflow-y-auto p-4">{children}</body>
+      <body className="h-full w-full flex flex-col bg-background text-primary font-imperial overflow-y-auto p-4">{children}</body>
     </html>
   );
 }
