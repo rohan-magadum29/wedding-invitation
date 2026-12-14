@@ -19,7 +19,7 @@ const LandingPage = () => {
     duration: 2,
     ease: "easeInOut",
   }}
-  className="inline-block text-center text-4xl md:text-6xl my-2 font-medium border-t border-b border-primary px-8 py-2 "
+  className="inline-block text-center text-4xl md:text-6xl my-2 font-semibold border-t border-b border-primary px-8 py-2 "
 >
   Wedding Invitation
 </motion.span>

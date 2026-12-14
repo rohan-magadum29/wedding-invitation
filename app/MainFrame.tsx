@@ -105,7 +105,7 @@ const MainFrame = () => {
       </motion.div>
 
 
-        <motion.span className="mt-4 text-2xl font-medium flex gap-2" 
+        <motion.span className="mt-4 text-2xl font-semibold flex gap-2" 
           initial={{
             opacity : 0
           }}
@@ -135,7 +135,7 @@ const MainFrame = () => {
               }}
                     className="cursor-pointer font-sans mt-2 inline-flex items-center justify-center gap-2 rounded-full border border-primary bg-primary px-8 py-2.5 text-sm font-semibold text-white shadow-md"
                   >
-                    (लग्न)
+                    लग्न
                   </button>
           </div>
     </div>
