@@ -4,8 +4,8 @@
   --background : #F8F3E8;
   --primary: #e49826;
   --secondary: #790D16;
+  color-scheme: light only;
 }
-
 @theme inline {
   --color-background : var(--background);
   --color-primary: var(--primary);
