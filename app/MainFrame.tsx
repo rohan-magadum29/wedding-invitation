@@ -1,7 +1,7 @@
 import Divider from "@/components/Divider";
 import GaneshIcon from "@/components/GaneshIcon";
+import { motion } from "motion/react";
 import Image from "next/image";
-import { motion, Variants } from "motion/react";
 const topText = {
   hidden: {
     opacity: 0,
@@ -43,10 +43,7 @@ const namesContainerVariants = {
   },
 };
 
-const scrollToId = (id : string) => {
-  const element  = document.getElementById(id)
-  element?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-}
+
 
 const MainFrame = () => {
   return (
@@ -59,7 +56,7 @@ const MainFrame = () => {
           alt="Frame"
           loading="eager"
           className="object-cover p-4 object-top
-          mask-[radial-gradient(ellipse_90%_90%_at_50%_50%,black_40%,transparent_60%)]
+          mask-[radial-gradient(ellipse_90%_90%_at_50%_50%,black_45%,transparent_60%)]
           md:object-center
           "
         />
@@ -105,7 +102,7 @@ const MainFrame = () => {
       </motion.div>
 
 
-        <motion.span className="mt-4 text-2xl font-semibold flex gap-2" 
+        <motion.span className="mt-4 text-2xl font-medium flex gap-2" 
           initial={{
             opacity : 0
           }}
@@ -120,24 +117,7 @@ const MainFrame = () => {
           28th  December  2026
         </motion.span>
 
-          <div className="flex items-center justify-center gap-4 mt-28">
-             <button
-              onClick={() => {
-                scrollToId('haldi')
-              }}
-                    className="cursor-pointer font-sans mt-2 inline-flex items-center justify-center gap-2 rounded-full border border-primary bg-primary px-8 py-2.5 text-sm font-semibold text-white shadow-md"
-                  >
-                    हळद
-                  </button>
-                  <button
-                   onClick={() => {
-                scrollToId('lagna')
-              }}
-                    className="cursor-pointer font-sans mt-2 inline-flex items-center justify-center gap-2 rounded-full border border-primary bg-primary px-8 py-2.5 text-sm font-semibold text-white shadow-md"
-                  >
-                    लग्न
-                  </button>
-          </div>
+         
     </div>
   )
 }
