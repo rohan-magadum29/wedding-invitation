@@ -51,6 +51,7 @@ const MainFrame = () => {
 
      <div className="absolute inset-0 -z-10 h-140">
         <Image
+                sizes="100vw"
           src="/Images/Frame.png"
           fill
           alt="Frame"

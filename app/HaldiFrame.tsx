@@ -43,6 +43,7 @@ const HaldiFrame = () => {
     >
         <div className="absolute inset-0 -z-10 h-140">
                 <Image
+                sizes="100vw"
                   src="/Images/HaldiBg.png"
                   fill
                   alt="Frame"
