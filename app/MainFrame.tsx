@@ -2,6 +2,7 @@ import Divider from "@/components/Divider";
 import GaneshIcon from "@/components/GaneshIcon";
 import { motion } from "motion/react";
 import Image from "next/image";
+import MotionImage from "./MotionImage";
 const topText = {
   hidden: {
     opacity: 0,
@@ -43,11 +44,10 @@ const namesContainerVariants = {
   },
 };
 
-
-
 const MainFrame = () => {
   return (
     <div className="flex flex-col w-full items-center justify-start relative max-w-sm ">
+
 
      <div className="absolute inset-0 -z-10 h-140">
         <Image
@@ -118,7 +118,7 @@ const MainFrame = () => {
           28th  December  2026
         </motion.span>
 
-         
+         <MotionImage src={"/Images/Groom_Bride.png"} alt="Groom Bride Graphic" width={250} height={250} className="absolute mt-52 -z-10 opacity-7.5"/>
     </div>
   )
 }

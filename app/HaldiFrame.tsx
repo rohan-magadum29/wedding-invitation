@@ -1,6 +1,7 @@
 
 import { motion, Variants } from "motion/react";
 import Image from "next/image";
+import MotionImage from "./MotionImage";
 
 const cardVariants : Variants = {
   hidden: { opacity: 0, y: 20 },
@@ -164,6 +165,7 @@ const HaldiFrame = () => {
       >
         ✦ ❀ ✦
       </motion.span>
+       <MotionImage src={"/Images/HaldiArt.png"} alt="Groom Bride Graphic" width={250} height={250} className="absolute mt-52 -z-10 opacity-7.5"/>
     </motion.section>
   );
 };

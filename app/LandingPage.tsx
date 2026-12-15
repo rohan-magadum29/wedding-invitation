@@ -5,6 +5,7 @@ import { Phone } from "lucide-react";
 import { motion } from "motion/react";
 import HaldiFrame from "./HaldiFrame";
 import MainFrame from "./MainFrame";
+import MotionImage from "./MotionImage";
 import MusicButton from "./MusicButton";
 import WeddingFrame from "./WeddingFrame";
 const LandingPage = () => {
@@ -14,6 +15,23 @@ const LandingPage = () => {
 }
   return (
     <>
+   <div className="flex justify-center items-center w-full">
+<MotionImage src={"/Images/Shehnai.png"} alt="Shehnai Image"  width={50}
+          height={50}
+        initial={{y: 0,x: 0,scale : 1, }}
+animate={{
+  scale : [1,0.98,1,1.02,1],
+  y: [0,2,0,-2, 0],
+  x : [0,-2,0,2,0]
+}}
+transition={{
+  duration: 5,
+  ease: "easeInOut",
+  repeat: Infinity,
+  repeatType: "loop",
+}}
+          className="mr-4 object-contain scale-x-[-1] opacity-90"
+          />
         <motion.span
   initial={{
     clipPath: "inset(0 50% 0 50%)",
@@ -25,10 +43,26 @@ const LandingPage = () => {
     duration: 2,
     ease: "easeInOut",
   }}
-  className="inline-block text-center text-4xl md:text-6xl my-2 font-semibold border-t border-b border-primary px-8 py-2 "
+  className="w-fit text-center text-2xl md:text-6xl my-2 font-semibold border-t border-b border-primary px-8 py-2 "
 >
   Wedding Invitation
 </motion.span>
+ <MotionImage src={"/Images/Shehnai.png"} alt="Shehnai Image"  width={50}
+          height={50}
+          animate={{
+  scale : [1,0.98,1,1.02,1],
+  y: [0,2,0,-2, 0],
+  x : [0,-2,0,2,0]
+}}
+transition={{
+  duration: 5,
+  ease: "easeInOut",
+  repeat: Infinity,
+  repeatType: "loop",
+}}
+          className=" ml-4 object-contain opacity-90"
+          />
+   </div>
     <MainFrame />
     <span className="text-4xl md:text-6xl border-t border-b border-primary text-center py-2 px-6 mt-32">Events</span>
      <div className="flex items-center justify-center gap-4">
@@ -53,7 +87,7 @@ const LandingPage = () => {
     <WeddingFrame />
     <a
   href="tel:+918108923820"
-  className="border-2 border-primary rounded-full p-3 bg-primary fixed right-5 bottom-5 cursor-pointer"
+  className="border-2 border-primary rounded-full p-3 bg-primary fixed right-5 bottom-5 cursor-pointer z-50"
 >
   <Phone className="text-white w-6 h-6" />
 </a>
