@@ -1,13 +1,21 @@
 
-"use client";
-
+'use client';
 import { Phone } from "lucide-react";
 import { motion } from "motion/react";
-import HaldiFrame from "./HaldiFrame";
 import MainFrame from "./MainFrame";
 import MotionImage from "./MotionImage";
 import MusicButton from "./MusicButton";
 import WeddingFrame from "./WeddingFrame";
+import dynamic from "next/dynamic";
+const CoupleCarousel =  dynamic(
+  () => import("./CoupleCarousel"),
+  {
+    ssr: false,
+    loading: () => (
+      <div className="w-full aspect-3/4 animate-pulse" />
+    ),
+  }
+);
 const LandingPage = () => {
   const scrollToId = (id : string) => {
   const element  = document.getElementById(id)
@@ -85,6 +93,7 @@ transition={{
                   </button>
           </div> */}
     {/* <HaldiFrame /> */}
+    <CoupleCarousel />
     <WeddingFrame />
     <a
   href="tel:+918108923820"

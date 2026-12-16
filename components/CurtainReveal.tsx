@@ -1,6 +1,4 @@
 
-"use client";
-
 const CurtainReveal = () => {
   return (
     <img

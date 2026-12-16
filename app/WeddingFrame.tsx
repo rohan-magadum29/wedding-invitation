@@ -44,7 +44,7 @@ const WeddingFrame = () => {
     >
         <div className="absolute inset-0 -z-10 h-140">
                         <Image
-                                        sizes="100vw"
+                                        sizes="80vw"
                           src="/Images/WeddingBg.png"
                           fill
                           alt="Frame"

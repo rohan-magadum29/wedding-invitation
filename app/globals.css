@@ -12,3 +12,9 @@
   --color-secondary: var(--secondary);
   --font-imperial : var(--font-imperial)
 }
+
+/* Active bullet */
+.couple-swiper .swiper-pagination-bullet-active {
+  background-color: var(--primary);
+  opacity: 1;
+}
