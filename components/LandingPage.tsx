@@ -5,8 +5,8 @@ import { motion } from "motion/react";
 import MainFrame from "./MainFrame";
 import MotionImage from "./MotionImage";
 import MusicButton from "./MusicButton";
-import WeddingFrame from "./WeddingFrame";
 import dynamic from "next/dynamic";
+import WeddingFrame from "./WeddingFrame";
 const CoupleCarousel =  dynamic(
   () => import("./CoupleCarousel"),
   {

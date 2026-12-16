@@ -17,6 +17,7 @@ const CurtainReveal = ({
           <img
           src="/Images/CurtainStill.png"
           alt=""
+          loading="eager"
           className="fixed inset-0 z-100 h-full w-full object-fill"
         />
           <button
@@ -30,14 +31,12 @@ const CurtainReveal = ({
           </button>
         </div>
       )}
-
-      {isStarted && (
         <img
+          loading="eager"
           src="/videos/CurtainFinal.webp"
           alt=""
-          className="fixed inset-0 z-100 h-full w-full object-fill pointer-events-none"
+          className={`fixed inset-0 z-100 h-full w-full object-fill pointer-events-none ${isStarted ? "opacity-100" : "opacity-0"}`}
         />
-      )}
     </>
   );
 };

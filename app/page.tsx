@@ -1,7 +1,7 @@
 
 'use client';
 import CurtainReveal from '@/components/CurtainReveal';
-import LandingPage from './LandingPage';
+import LandingPage from '../components/LandingPage';
 import { useState } from 'react';
 export default function Home() {
     const [isPlayingMusic, setIsPlayingMusic] = useState(false);
