@@ -91,7 +91,7 @@ export default function CoupleCarousel() {
           pauseOnMouseEnter: true,
         }}
         loop
-        pagination={{ clickable: true }}
+        // pagination={{ clickable: true }}
         breakpoints={{
           640: { slidesPerView: 2.5 },
           1024: { slidesPerView: 2.5 },
