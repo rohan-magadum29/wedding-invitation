@@ -16,7 +16,13 @@ const CoupleCarousel =  dynamic(
     ),
   }
 );
-const LandingPage = () => {
+const LandingPage = ({
+  isPlayingMusic ,
+  setIsPlayingMusic
+} : {
+  isPlayingMusic : boolean,
+  setIsPlayingMusic : React.Dispatch<React.SetStateAction<boolean>>
+}) => {
   const scrollToId = (id : string) => {
   const element  = document.getElementById(id)
   element?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -101,7 +107,7 @@ transition={{
 >
   <Phone className="text-white w-6 h-6" />
 </a>
-    <MusicButton />
+    <MusicButton isPlayingMusic={isPlayingMusic} setIsPlayingMusic={setIsPlayingMusic}/>
     <span className="font-medium text-2xl">Made With Love</span>
     <hr className="mt-2 w-full"/>
     </>

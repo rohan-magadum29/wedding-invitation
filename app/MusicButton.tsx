@@ -1,42 +1,53 @@
+
 "use client";
 
 import { Volume2, VolumeOff } from "lucide-react";
-import { useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 
-const MusicButton = () => {
+type MusicButtonProps = {
+  isPlayingMusic: boolean;
+  setIsPlayingMusic: React.Dispatch<React.SetStateAction<boolean>>;
+};
+
+const MusicButton = ({
+  isPlayingMusic,
+  setIsPlayingMusic,
+}: MusicButtonProps) => {
   const audioRef = useRef<HTMLAudioElement>(null);
-  const [isPlaying, setIsPlaying] = useState(false);
+  const isInitialRender = useRef(true);
 
-  const toggleMusic = async () => {
+  useEffect(() => {
+    if (isInitialRender.current) {
+      isInitialRender.current = false;
+      return;
+    }
+
     const audio = audioRef.current;
     if (!audio) return;
 
-    if (audio.paused) {
-      try {
-        await audio.play();
-        setIsPlaying(true);
-      } catch (error) {
+    if (isPlayingMusic) {
+      audio.play().catch((error) => {
         console.error("Music playback failed:", error);
-      }
+        setIsPlayingMusic(false);
+      });
     } else {
       audio.pause();
-      setIsPlaying(false);
     }
-  };
+  }, [isPlayingMusic, setIsPlayingMusic]);
 
   return (
     <>
-      <audio ref={audioRef} src="/Music/BackgroundMusic.mp3" loop  />
+      <audio ref={audioRef} src="/Music/BackgroundMusic.mp3" loop preload="auto" />
 
       <button
-        onClick={toggleMusic}
-        aria-label={isPlaying ? "Pause music" : "Play music"}
-        className="border-2 border-primary rounded-full p-3 bg-primary fixed left-5 bottom-5 cursor-pointer z-50"
+        onClick={() => setIsPlayingMusic((prev) => !prev)}
+        aria-label={isPlayingMusic ? "Pause music" : "Play music"}
+        className="fixed left-5 bottom-5 z-50 cursor-pointer rounded-full border-2 border-primary bg-primary p-3"
       >
-        {isPlaying ? (
-          <Volume2 className="text-white w-6 h-6" />
+        {isPlayingMusic ? (
+          <Volume2 className="h-6 w-6 text-white" />
         ) : (
-          <VolumeOff className="text-white w-6 h-6" />
+          <VolumeOff className="h-6 w-6 text-white" />
         )}
       </button>
     </>
