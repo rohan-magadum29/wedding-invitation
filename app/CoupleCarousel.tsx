@@ -79,11 +79,11 @@ export default function CoupleCarousel() {
         slidesPerView={1.5}
         speed={1000}
         coverflowEffect={{
-          rotate: 10,
-          stretch: 10,
-          depth: 100,
+          rotate: 15,
+          stretch: 0,
+          depth: 250,
           modifier: 1,
-          slideShadows: false,
+          slideShadows: true,
         }}
         autoplay={{
           delay: 3000,
@@ -91,7 +91,6 @@ export default function CoupleCarousel() {
           pauseOnMouseEnter: true,
         }}
         loop
-        // pagination={{ clickable: true }}
         breakpoints={{
           640: { slidesPerView: 2.5 },
           1024: { slidesPerView: 2.5 },
