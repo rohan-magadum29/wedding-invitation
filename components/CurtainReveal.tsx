@@ -33,7 +33,7 @@ const CurtainReveal = ({
       )}
         <img
           loading="eager"
-          src="/videos/CurtainFinal.webp"
+          src="/Images/CurtainFinal.webp"
           alt=""
           className={`fixed inset-0 z-100 h-full w-full object-fill pointer-events-none ${isStarted ? "opacity-100" : "opacity-0"}`}
         />
