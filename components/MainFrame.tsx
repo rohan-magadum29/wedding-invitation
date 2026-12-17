@@ -46,10 +46,10 @@ const namesContainerVariants = {
 
 const MainFrame = () => {
   return (
-    <div className="flex flex-col w-full items-center justify-start relative max-w-sm ">
+    <div className="flex flex-col w-full items-center justify-start relative max-w-sm md:max-w-xl">
 
 
-     <div className="absolute inset-0 -z-10 h-140">
+     <div className="absolute inset-0 -z-10 h-140 md:h-200">
         <Image
                 sizes="80vw"
           src="/Images/Frame.png"
@@ -63,7 +63,7 @@ const MainFrame = () => {
         />
       </div>
 
-      <GaneshIcon className="w-12 h-12 md:h-16 md:w-16 text-primary mt-24 mb-2"/>
+      <GaneshIcon className="w-12 h-12 md:h-16 md:w-16 text-primary mt-24 md:mt-40 mb-2"/>
       <motion.span
         variants={topText}
         initial="hidden"
@@ -84,7 +84,7 @@ const MainFrame = () => {
 
 
 
-        <Divider className="w-32 mt-4"/>
+        <Divider className="w-32 mt-4 md:mt-12"/>
       <motion.div
         variants={namesContainerVariants}
         initial="hidden"
@@ -95,7 +95,7 @@ const MainFrame = () => {
           <motion.span
             key={name}
             variants={fadeInVariants}
-            className="text-4xl  font-medium"
+            className="text-4xl md:text-5xl  font-medium"
           >
             {name}
           </motion.span>
@@ -103,7 +103,7 @@ const MainFrame = () => {
       </motion.div>
 
 
-        <motion.span className="mt-4 text-2xl font-medium flex gap-2" 
+        <motion.span className="mt-4 md:mt-12 text-2xl md:text-4xl font-medium flex gap-2" 
           initial={{
             opacity : 0
           }}
@@ -118,7 +118,7 @@ const MainFrame = () => {
           28th  December  2026
         </motion.span>
 
-         <MotionImage src={"/Images/Groom_Bride.png"} alt="Groom Bride Graphic" width={250} height={250} className="absolute mt-52 -z-10 opacity-7.5"/>
+         <MotionImage src={"/Images/Groom_Bride.png"} alt="Groom Bride Graphic" width={250} height={250} className="absolute mt-52 md:mt-80 -z-10 opacity-7.5"/>
     </div>
   )
 }

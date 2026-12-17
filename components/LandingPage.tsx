@@ -78,7 +78,7 @@ transition={{
           />
    </div>
     <MainFrame />
-    <span className="mt-32"/>
+    <span className="mt-32 md:mt-48"/>
     {/* <span className="text-4xl md:text-6xl border-t border-b border-primary text-center py-2 px-6 mt-32">Events</span> */}
      {/* <div className="flex items-center justify-center gap-4">
              <button

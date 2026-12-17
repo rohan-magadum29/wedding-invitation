@@ -40,9 +40,9 @@ const WeddingFrame = () => {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, amount: 0.2 }}
-      className="relative mx-auto mb-12 flex h-fit w-full max-w-sm flex-col items-center gap-4 rounded-xl  p-5  shadow-sm"
+      className="relative mx-auto mb-12 flex h-fit w-full max-w-sm md:max-w-xl flex-col items-center gap-4 rounded-xl  p-5  shadow-sm"
     >
-        <div className="absolute inset-0 -z-10 h-140">
+        <div className="absolute inset-0 -z-10 h-140 md:h-200">
                         <Image
                                         sizes="80vw"
                           src="/Images/WeddingBg.png"
@@ -58,14 +58,14 @@ const WeddingFrame = () => {
       {/* Header */}
       <motion.span
         variants={itemVariants}
-        className="mt-48 text-xs font-semibold tracking-[0.3em] text-primary/60"
+        className="mt-48 md:mt-72 text-xs md:text-md font-semibold tracking-[0.3em] text-primary/60"
       >
         शुभ मंगलम
       </motion.span>
 
       <motion.span
         variants={itemVariants}
-        className="text-xl font-semibold text-primary"
+        className="text-xl md:text-2xl font-semibold text-primary"
       >
         ✨ शुभविवाह ✨
       </motion.span>
@@ -76,34 +76,34 @@ const WeddingFrame = () => {
         className="flex w-1/2 items-center gap-3"
       >
         <div className="h-px flex-1 bg-primary/30" />
-        <span className="text-xs text-primary">✦</span>
+        <span className="text-xs md:text-sm text-primary">✦</span>
         <div className="h-px flex-1 bg-primary/30" />
       </motion.div>
 
       {/* Date and time */}
       <motion.span
         variants={itemVariants}
-        className="mt-2 text-3xl text-center font-semibold text-primary"
+        className="mt-2 md:mt-8 text-3xl md:text-4xl text-center font-semibold text-primary"
       >
         २८ डिसेंबर २०२६
       </motion.span>
 
       <motion.span
         variants={itemVariants}
-        className="text-lg font-medium text-primary/80"
+        className="text-lg md:text-xl font-medium text-primary/80"
       >
         सायंकाळी ५:००
       </motion.span>
 
       <motion.div
         variants={itemVariants}
-        className="my-1 h-px w-2/3 bg-primary/25"
+        className="my-1 h-px w-2/3 md:w-1/2 bg-primary/25"
       />
 
       {/* Venue */}
       <motion.div
         variants={itemVariants}
-        className="mt-24 flex flex-col items-center gap-2"
+        className="mt-24 md:mt-52 flex flex-col items-center gap-2"
       >
         <span className="text-lg font-semibold text-primary">
           स्थळ
@@ -168,7 +168,7 @@ const WeddingFrame = () => {
       >
         ✦ ❀ ✦
       </motion.span>
-       <MotionImage src={"/Images/Hawan.png"} alt="Groom Bride Graphic" width={250} height={250} className="absolute mt-52 -z-10 opacity-7.5"/>
+       <MotionImage src={"/Images/Hawan.png"} alt="Groom Bride Graphic" width={250} height={250} className="absolute mt-52 md:mt-80 -z-10 opacity-7.5"/>
     </motion.section>
   );
 };

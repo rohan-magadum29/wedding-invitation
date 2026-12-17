@@ -58,11 +58,11 @@ export default function CoupleCarousel() {
   return (
     <section
       ref={sectionRef}
-      className="w-full px-2 md:px-48"
+      className="w-full px-2 md:px-24 lg:px-48"
     >
       <div className="text-center mb-8 text-primary">
-        <p className="text-4xl font-semibold">Our Memories</p>
-        <h2 className="text-3xl mt-3 font-medium">
+        <p className="text-4xl md:text-5xl font-semibold">Our Memories</p>
+        <h2 className="text-3xl md:text-4xl mt-3 font-medium">
           Together Forever
         </h2>
       </div>
