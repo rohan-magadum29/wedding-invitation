@@ -48,10 +48,9 @@ const HaldiFrame = () => {
                   src="/Images/HaldiBg.png"
                   fill
                   alt="Frame"
-                  loading="eager"
+                  loading="lazy"
                   className="object-cover p-4 object-top
                   mask-[radial-gradient(ellipse_90%_90%_at_50%_50%,black_45%,transparent_60%)]
-                  
                   "
                 />
               </div>

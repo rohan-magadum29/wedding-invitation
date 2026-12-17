@@ -104,7 +104,7 @@ export default function CoupleCarousel() {
                 src={src}
                 alt={`Pooja and Dhananjay - Memory ${index + 1}`}
                 fill
-                loading={index === 0 ? "eager" : "lazy" }
+                loading={"lazy"}
                 sizes="(max-width: 640px) 80vw, 50vw"
                 className="object-cover rounded-xl"
               />

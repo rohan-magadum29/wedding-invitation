@@ -37,7 +37,13 @@ const MusicButton = ({
 
   return (
     <>
-      <audio ref={audioRef} src="/Music/BackgroundMusic.mp3" loop preload="auto" />
+      <audio ref={audioRef}  loop preload="none" >
+        <source
+          src="/Music/BackgroundMusic.opus"
+          type="audio/webm; codecs=opus"
+        />
+        <source src="/Music/BackgroundMusic.mp3" type="audio/mpeg" />
+        </audio>
 
       <button
         onClick={() => setIsPlayingMusic((prev) => !prev)}
