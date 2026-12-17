@@ -13,6 +13,19 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async headers() {
+    return [
+      {
+        source: "/(Music|Images)/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=172800",
+          },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
